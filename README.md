@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Guddu Sharma. Full Stack AI Developer / Generative AI / LLM, RAG &amp; agents.">
+  <img src="assets/hero.svg" width="100%" alt="Guddu Sharma. Full Stack AI Developer / Prompt engineering / AI-assisted development.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build AI products end to end. Generative AI, RAG and multi-agent systems. Full-stack apps with LLMs inside. Full Stack AI Developer at Conscious Creations AI, based in Jaipur. I build AI-powered applications: Generative AI, RAG pipelines, multi-agent systems and full-stack apps. My repos cover Gemini and Groq, FAISS retrieval, LangGraph agents, YOLO11 vision and the MLOps around them: Docker, DVC and CI/CD. Right now: building AI agents and RAG systems at Conscious Creations AI.">
+  <img src="assets/about.svg" width="100%" alt="I build software products with AI. Prompt engineering and agentic workflows. From idea to working product, powered by Claude. Full Stack AI Developer based in Jaipur, previously at Create Consciously AI Pvt Ltd. I built complete software products with AI tools like Claude, using prompt engineering and agentic workflows. My repos cover Gemini and Groq apps, RAG with FAISS, LangGraph agents, YOLO11 vision and MLOps with Docker, DVC and CI/CD. Right now: building AI products with Claude and prompt engineering.">
 </p>
 
 <p align="center">
